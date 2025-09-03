@@ -1,0 +1,28 @@
+# Применяется ко всем текстовым файлам
+* text=auto eol=lf
+
+# Java исходники
+*.java text eol=lf
+
+# Конфигурации
+*.xml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.properties text eol=lf
+*.gradle text eol=lf
+*.md text eol=lf
+*.gitignore text eol=lf
+
+# Скрипты
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Бинарные файлы — не трогаем
+*.jar binary
+*.war binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
