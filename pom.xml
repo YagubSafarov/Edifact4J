@@ -71,7 +71,7 @@
             <executions>
               <execution>
                 <id>spotbugs</id>
-                <phase>compile</phase> <!-- или verify для spotbugs:check -->
+                <phase>compile</phase>
                 <goals>
                   <goal>spotbugs</goal>
                 </goals>
